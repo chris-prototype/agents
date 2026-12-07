@@ -12,6 +12,9 @@ Conventions are important for providing consistency.
 ## Secrets
 - Prefer setting platform secrets instead of using .env files.
 
+## Git Commit Messages
+ - [Git](https://git-scm.com/docs/SubmittingPatches#describe-changes) recommends imperative mood for commit messages.
+
 # Style
 
 ## Python
