@@ -1,16 +1,17 @@
 # file is used organization wide for all repositories in multiple languages
 # .gitignore and .gitattributes are used to configure git
-# <name>/ matches folders and sub-folders
+# <name>/ matches all folders in this directory and sub-directories
+# <name> matches all files in this directory sub-directories
 
 # created by replit
-.agents/
 .replit
+.agents/
 .pythonlibs/
 
 # configured publish directory for vite
 _vite-out/
 
-# begings with _private
+# for user private use
 _private*
 
 # created by MacOS
@@ -27,6 +28,3 @@ _private*
 __pycache__/
 .pytest_cache/
 .ruff_cache/
-
-# created by c and cpp
-**/out/
